@@ -27,9 +27,6 @@ To organize procurement activities, track purchasing records, monitor goods rece
 
 Project File
 
-Procurement_Management_System.xlsx
+Procurement.xlsx
 
-Author
-
-Procurement Analyst – Portfolio Project# procurement-management-system
 End-to-End Procurement Management System using Microsoft Excel – Vendors, PR, PO, GRN and Invoice Tracking.
